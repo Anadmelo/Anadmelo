@@ -1,8 +1,8 @@
 <!-- ======================= BANNER SUPERIOR (onda) ======================= --> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E2A33,60:3B1450,100:7A1F4D&height=180&section=header&text=Julia%20Melo&fontColor=ffffff&fontSize=45&animation=fadeIn&fontAlignY=32" alt="Julia Melo" /> <!-- ======================= TEXTO QUE "DIGITA" SOZINHO ======================= --> <p align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C06BE0&center=true&vCenter=true&width=520&lines=Python;Criando+sites+e+Desenvolvimento+Web;JavaScript+%26+Java;Graduanda+em+Administra%C3%A7%C3%A3o;Aberta+a+oportunidades+remotas" alt="Typing SVG" /> </a> </p> <!-- ======================= SOBRE MIM ======================= --> <h3>💻 Sobre mim</h3>
 
-Estudante de Administração e aprendiz de programação. Gosto de criar sites, desenhar ✏️ e transformar ideias em código.
+Graduanda em Administração e aprendiz de programação. Gosto de criar sites, desenhar e transformar ideias em código.
 
-Tenho experiência em suporte de TI e estou aberta a oportunidades remotas 🌎
+Tenho experiência em suporte de TI e estou aberta a oportunidades 🌎
 
 <!-- ======================= PROJETOS ======================= --> <h3>🚀 Projetos</h3>
 
