@@ -1,64 +1,11 @@
+<!-- ======================= BANNER SUPERIOR (onda) ======================= --> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2a33,60:3f6f63,100:7fd1a8&height=180&section=header&text=Julia%20Melo&fontColor=ffffff&fontSize=45&animation=fadeIn&fontAlignY=32" alt="Julia Melo" /> <!-- ======================= TEXTO QUE "DIGITA" SOZINHO ======================= --> <p align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7FD1A8&center=true&vCenter=true&width=520&lines=Python;Criando+sites+e+Desenvolvimento+Web;JavaScript+%26+Java;Graduanda+em+Administra%C3%A7%C3%A3o;Aberta+a+oportunidades+remotas" alt="Typing SVG" /> </a> </p> <!-- ======================= SOBRE MIM ======================= --> <h3>💻 Sobre mim</h3>
 
-<h1 align="center"> Olá mundo!  <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"></h1>
+Estudante de Administração e aprendiz de programação. Gosto de criar sites, desenhar ✏️ e transformar ideias em código.
 
+Tenho experiência em suporte de TI e estou aberta a oportunidades remotas 🌎
 
+<!-- ======================= PROJETOS ======================= --> <h3>🚀 Projetos</h3>
 
+Em breve, meus primeiros projetos por aqui.
 
-
-<img align="right" height="500em" src="Midias/hollow.png" style="display: flex; justify-content: center; float: right;">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-julia-teixeira-499531242/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anadmelosz/profilecard/?igsh=M3c1NTB0dzRkeDd3)
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anadmelo)
-
-
-
-![Anadmelo GitHub stats](https://github-readme-stats.vercel.app/api?username=Anadmelo&show_icons=true&theme=radical)
-
-
-
-<div style="displax:flex; flex-direction: row;justify-content: space-between; gap:1rem">
-  <img height="130em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Anadmelo&layout=compact&langs_count=7&theme=tokyonight"/>
-  <img height="130em" src="Midias/fs1.gif"/>
-  
-</div>
-<br>
-
-<br>
-<br>
-<h1 align="center">Tecnologias que eu uso no meu dia:</h1> 
-
-<div align="center"  style="display:flex; justify-content: center; height="30"; width="40"><br>
-   <img alt="html5" height="40"  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-   <img alt="css"   height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-   <img alt="javascript" height="40" src="https://gist.githubusercontent.com/victoriaflb/9d2bd432bcd753a047f903c917fb8803/raw/d183ace5483667c8bbe87939ec54726f6210e997/js.svg">
-   <img alt="React" height="40" src="https://gist.githubusercontent.com/victoriaflb/ea91243f5a81b6096bcb93a59abb4339/raw/77edcb5538e945f675ee09ea7b8533a21157cf69/react.svg">
-  <img alt="MySQL" height="40" src="https://gist.githubusercontent.com/victoriaflb/a792cf2ab65a30b91cfda36f9010c873/raw/1457b20b3d60900100ab5a7d56a5c2fe9a983a62/mysql.svg">
-   <img alt="pyhton" height="40"  src="https://gist.githubusercontent.com/victoriaflb/41665548fd3126bfd554fa00c8a678c6/raw/e9a33588248f3b4c45f3b327e060aed41b742a3c/python.svg">
-   <img alt="github" height="40"  src="https://gist.githubusercontent.com/victoriaflb/97efd83c87833da6515ad7af12a2eabb/raw/2b31cc77e8fdd142b8875f13b0de1be49e367978/github.svg">
-   <img alt="codepen.io" height="40"  src="https://gist.githubusercontent.com/victoriaflb/0b500398755a3bacf45aaff7e7b17bfd/raw/f12bdff7c0f22fbdb98e35eeae996f6ed0a7fc9c/codepen.svg">
-   <img alt="figma" height="40"  src="https://gist.githubusercontent.com/victoriaflb/7ba7929d69bbe856319f34c6a1851ae1/raw/596b872f28dc0dc79d9d2cdb7856dd90225fc831/figma.svg">
-   <img alt="php" height="40"  src="https://gist.githubusercontent.com/victoriaflb/f73a74d5d1c973961e653c934afda78e/raw/b7bb0cc13eb73d372c9200f5f0c4a16ba0196e67/php.svg">
-  <img alt="linux" height="40" src="https://gist.githubusercontent.com/victoriaflb/ae6d81fe72aecd3ca824fce7504154c1/raw/20fa99aba7815480279fd6f0da2d47b8b222cb9f/linux2.svg">
-    <img alt="java" height="40" src="https://gist.githubusercontent.com/victoriaflb/77b5480d04dca4522ce33ac7d533c346/raw/f564163d4c10c5669788e38366c889175f2cc4fe/java.svg">
-    <img alt="flutter" height="40" src="https://gist.githubusercontent.com/victoriaflb/7d947a608e5004df3b0e47d28f52db83/raw/1d72e5b0cd8eaa6933a788c2c53a171106b8e52e/flutter.svg">
-
-
-
-  
-  
-  
-
-
-  
-
-
-        
-</div>
-
-<br>
-<br>
-<br>
-
-<img style="width:500rem" src="Midias/fs3.gif" class="rotate-image">
-
+<!-- ======================= CONTATO ======================= --> <p> <a href="mailto:ajteixeira.adm@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a> <a href="https://www.linkedin.com/in/anajmelo3337/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> </p> <!-- ======================= GIF ======================= --> <p> <img height="160" src="https://media1.tenor.com/m/QGbGaD8vWb4AAAAC/batman-dark-knight.gif" alt="Batman" /> </p> <br> <!-- ======================= TECNOLOGIAS ======================= --> <h2 align="center">🛠️ Tecnologias</h2> <p align="center"> <img alt="HTML5" height="42" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"> <img alt="CSS3" height="42" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"> <img alt="JavaScript" height="42" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"> <img alt="Python" height="42" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"> <img alt="Excel" height="42" src="https://cdn.simpleicons.org/microsoftexcel/217346"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"> <img alt="GitHub" height="42" src="https://cdn.simpleicons.org/github/181717"> </picture> </p> <br>
